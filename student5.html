@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيف محمد عبد الله | ALNOWAB</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <div class="background-effects">
+        <div class="glow"></div>
+        <div class="floating-shape"></div>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-content">
+            <a href="index.html" class="brand">
+                <span class="brand-icon">A</span>
+                <span class="brand-name">ALNOWAB</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="index.html#students">الباحثون</a>
+                <a href="references.html">المراجع</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="research-hero">
+            <span class="section-tag">الباحث الخامس</span>
+
+            <h1>دور GPU وTPU في كفاءة الطاقة</h1>
+
+            <p>
+                دراسة دور وحدات معالجة الرسوميات
+                ووحدات معالجة الموترات في تسريع العمليات
+                الحسابية وتحسين كفاءة استهلاك الطاقة،
+                خاصة في تطبيقات الذكاء الاصطناعي.
+            </p>
+
+            <div class="research-author">
+                <i data-lucide="user-round"></i>
+                <span>إعداد الطالب: سيف محمد عبد الله</span>
+            </div>
+        </section>
+
+        <section class="research-content">
+
+            <article class="research-section">
+                <h2>
+                    <i data-lucide="book-open"></i>
+                    مقدمة البحث
+                </h2>
+
+                <p>
+                    أدى التطور الكبير في الذكاء الاصطناعي
+                    والتعلم الآلي إلى زيادة الحاجة إلى
+                    قدرات حاسوبية عالية لتنفيذ العمليات
+                    الحسابية المعقدة.
+                </p>
+
+                <p>
+                    ولهذا ظهرت معالجات متخصصة مثل GPU
+                    وTPU، تساعد على تنفيذ عدد كبير من
+                    العمليات في وقت واحد، وقد تساهم
+                    في تقليل الطاقة اللازمة لإنجاز
+                    بعض المهام مقارنة باستخدام معالج
+                    عام وحده.
+                </p>
+            </article>
+
+            <article class="research-section">
+                <h2>
+                    <i data-lucide="cpu"></i>
+                    أولًا: ما هو GPU؟
+                </h2>
+
+                <p>
+                    اختصار GPU يعني Graphics Processing Unit،
+                    أي وحدة معالجة الرسوميات.
+                </p>
+
+                <p>
+                    صُممت هذه الوحدة في الأساس لمعالجة
+                    الرسوم والصور، لكنها أصبحت تُستخدم
+                    أيضًا في مجالات علمية وحسابية عديدة،
+                    ومنها تدريب نماذج الذكاء الاصطناعي.
+                </p>
+
+                <p>
+                    يتميز GPU بقدرته على تنفيذ عدد كبير
+                    من العمليات الحسابية المتشابهة
+                    بالتوازي، مما يجعله مناسبًا للمهام
+                    التي يمكن تقسيمها إلى أجزاء مستقلة.
+                </p>
+
+                <ul>
+                    <li>معالجة الرسوميات والفيديو.</li>
+                    <li>تدريب نماذج التعلم العميق.</li>
+                    <li>الحوسبة العلمية والمحاكاة.</li>
+                    <li>تنفيذ العمليات المتوازية.</li>
+                </ul>
+            </article>
+
+            <article class="research-section">
+                <h2>
+                    <i data-lucide="brain-circuit"></i>
+                    ثانيًا: ما هو TPU؟
+                </h2>
+
+                <p>
+                    اختصار TPU يعني Tensor Processing Unit،
+                    أي وحدة معالجة الموترات.
+                </p>
+
+                <p>
+                    وهي معالج متخصص صُمم لتسريع
+                    العمليات الحسابية المستخدمة في
+                    تطبيقات الذكاء الاصطناعي والتعلم
+                    الآلي، خصوصًا عمليات ضرب المصفوفات
+                    وجمع النتائج.
+                </p>
+
+                <p>
+                    تتميز بنية TPU بأنها مخصصة لأنواع
+                    معينة من العمليات الحسابية،
+                    ولذلك يمكنها تنفيذ بعض مهام
+                    الذكاء الاصطناعي بكفاءة مرتفعة.
+                </p>
+            </article>
+
+            <article class="research-section">
+                <h2>
+                    <i data-lucide="git-compare-arrows"></i>
+                    ثالثًا: الفرق بين CPU وGPU وTPU
+                </h2>
+
+                <div class="comparison-table-wrap">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>المعالج</th>
+                                <th>طبيعة العمل</th>
+                                <th>أهم الاستخدامات</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>CPU</td>
+                                <td>معالجة عامة ومرنة</td>
+                                <td>تشغيل البرامج ونظام التشغيل</td>
+                            </tr>
+
+                            <tr>
+                                <td>GPU</td>
+                                <td>معالجة متوازية واسعة</td>
+                                <td>الرسوميات والذكاء الاصطناعي</td>
+                            </tr>
+
+                            <tr>
+                                <td>TPU</td>
+                                <td>عمليات متخصصة للموترات</td>
+                                <td>تدريب وتشغيل نماذج التعلم الآلي</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p>
+                    لا يوجد معالج أفضل في جميع الحالات؛
+                    فالاختيار يعتمد على نوع المهمة
+                    والبرنامج وطريقة التنفيذ.
+                </p>
+            </article>
+
+            <article class="research-section">
+                <h2>
+                    <i data-lucide="zap"></i>
+                    رابعًا: كيف يساهم GPU في كفاءة الطاقة؟
+                </h2>
+
+                <p>
+                    يستطيع GPU تنفيذ عدد كبير من
+                    العمليات المتشابهة بالتوازي.
+                    وهذا قد يقلل الزمن اللازم لإنجاز
+                    بعض المهام الحسابية مقارنة بتنفيذها
+                    بطريقة متتابعة على معالج عام.
+                </p>
+
+                <p>
+                    وتعتمد كفاءة الطاقة هنا على مقدار
+                    العمل المنجز مقارنة بالطاقة
+                    المستهلكة، وليس على سرعة المعالجة
+                    وحدها.
+                </p>
+
+                <ul>
+                    <li>تنفيذ العمليات المتوازية بكفاءة.</li>
+                    <li>تسريع بعض تطبيقات الذكاء الاصطناعي.</li>
+                    <li>تحسين استغلال موارد الحوسبة.</li>
+                    <li>تقليل زمن تنفيذ بعض المهام المكثفة.</li>
+                </ul>
+            </article>
+
+            <article class="research-section">
+                <h2>
+                    <i data-lucide="leaf"></i>
+                    خامسًا: كيف يساهم TPU في كفاءة الطاقة؟
+                </h2>
+
+                <p>
+                    يعتمد TPU على تصميم متخصص
+                    للعمليات الرياضية التي تحتاجها
+                    الشبكات العصبية، وبذلك يمكنه
+                    تنفيذ هذه العمليات بكفاءة عالية
+                    عند استخدامه مع البرامج المناسبة.
+                </p>
+
+                <p>
+                    كما أن التكامل بين تصميم العتاد
+                    والبرمجيات يساعد على تحسين
+                    الاستفادة من الموارد وتقليل
+                    الطاقة المطلوبة لبعض أعباء العمل.
+                </p>
+
+                <ul>
+                    <li>تخصيص البنية للعمليات الحسابية الخاصة بالذكاء الاصطناعي.</li>
+                    <li>تحسين أداء عمليات المصفوفات.</li>
+                    <li>تقليل الوقت اللازم لبعض مهام التدريب والاستدلال.</li>
+                    <li>تحسين الأداء مقابل الطاقة في المهام المناسبة.</li>
+                </ul>
+            </article>
+
+            <article class="research-section">
+                <h2>
+                    <i data-lucide="activity"></i>
+                    سادسًا: مفهوم الأداء مقابل الطاقة
+                </h2>
+
+                <p>
+                    يُستخدم مقياس الأداء لكل واط
+                    (Performance per Watt) لتوضيح
+                    مقدار العمل الحسابي الذي يستطيع
+                    المعالج إنجازه مقابل استهلاك
+                    وحدة من الطاقة.
+                </p>
+
+                <div class="formula-box">
+                    كفاءة الطاقة = الأداء ÷ الطاقة المستهلكة
+                </div>
+
+                <p>
+                    كلما زادت كمية العمل المنجز
+                    لكل واط، كانت كفاءة الطاقة
+                    أفضل، بشرط أن تتم المقارنة
+                    في ظروف واختبارات متشابهة.
+                </p>
+            </article>
+
+            <article class="research-section">
+                <h2>
+                    <i data-lucide="scale"></i>
+                    سابعًا: هل TPU دائمًا أفضل من GPU؟
+                </h2>
+
+                <p>
+                    لا يمكن القول إن TPU أفضل دائمًا
+                    أو إن GPU أقل كفاءة في جميع الحالات.
+                    فكل منهما له تصميم واستخدامات مختلفة.
+                </p>
+
+                <ul>
+                    <li>
+                        قد يكون GPU مناسبًا عند الحاجة
+                        إلى المرونة ودعم أنواع متعددة
+                        من التطبيقات.
+                    </li>
+
+                    <li>
+                        قد يكون TPU مناسبًا لأعباء
+                        عمل الذكاء الاصطناعي التي
+                        تتوافق مع تصميمه وبرمجياته.
+                    </li>
+
+                    <li>
+                        تتغير كفاءة الطاقة حسب حجم
+                        المهمة والبرنامج والبيانات
+                        وطريقة تشغيل النظام.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="research-section">
+                <h2>
+                    <i data-lucide="lightbulb"></i>
+                    الخلاصة
+                </h2>
+
+                <p>
+                    يمثل كل من GPU وTPU تطورًا مهمًا
+                    في تصميم المعالجات المتخصصة.
+                    فقد ساعدا على تسريع العمليات
+                    الحسابية وتطوير تطبيقات الذكاء
+                    الاصطناعي.
+                </p>
+
+                <p>
+                    وتتحقق كفاءة الطاقة عندما يتم
+                    اختيار المعالج المناسب للمهمة،
+                    مع مراعاة الأداء والطاقة والوقت
+                    والبرمجيات المستخدمة.
+                </p>
+            </article>
+
+            <article class="research-section">
+                <h2>
+                    <i data-lucide="library"></i>
+                    المصادر والمراجع
+                </h2>
+
+                <ol class="source-list">
+
+                    <li>
+                        <strong>Google Cloud — TPU Architecture</strong>
+                        <p>
+                            شرح البنية المعمارية لوحدات TPU
+                            والفرق بينها وبين CPU وGPU.
+                        </p>
+                        <a href="https://docs.cloud.google.com/tpu/docs/system-architecture-tpu-vm"
+                           target="_blank" rel="noopener">
+                            الاطلاع على المرجع
+                        </a>
+                    </li>
+
+                    <li>
+                        <strong>Google Cloud — Energy Efficiency for AI and ML</strong>
+                        <p>
+                            توصيات تحسين كفاءة الطاقة
+                            في تطبيقات الذكاء الاصطناعي
+                            والتعلم الآلي.
+                        </p>
+                        <a href="https://docs.cloud.google.com/architecture/framework/sustainability/ai-ml-energy-efficiency"
+                           target="_blank" rel="noopener">
+                            الاطلاع على المرجع
+                        </a>
+                    </li>
+
+                    <li>
+                        <strong>Stanford — AI Index Report 2025</strong>
+                        <p>
+                            بيانات ومقارنات حول تطور
+                            كفاءة الطاقة في عتاد الذكاء الاصطناعي.
+                        </p>
+                        <a href="https://hai.stanford.edu/ai-index/2025-ai-index-report"
+                           target="_blank" rel="noopener">
+                            الاطلاع على التقرير
+                        </a>
+                    </li>
+
+                    <li>
+                        <strong>Epoch AI — ML Hardware Energy Efficiency</strong>
+                        <p>
+                            بيانات عن كفاءة الطاقة
+                            في وحدات معالجة الذكاء الاصطناعي.
+                        </p>
+                        <a href="https://epoch.ai/data-insights/ml-hardware-energy-efficiency"
+                           target="_blank" rel="noopener">
+                            الاطلاع على البيانات
+                        </a>
+                    </li>
+
+                </ol>
+            </article>
+
+        </section>
+
+        <div class="research-navigation">
+            <a href="student4.html" class="secondary-button">
+                الطالب السابق
+            </a>
+
+            <a href="student6.html" class="primary-button">
+                الطالب التالي
+                <i data-lucide="arrow-left"></i>
+            </a>
+        </div>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>ALNOWAB © <span id="year"></span> — مشروع بحثي تعليمي</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
